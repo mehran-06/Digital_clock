@@ -6,8 +6,6 @@ window.geometry("600x300")
 window.configure(bg="steelblue")
 
 label = Label(
-    window,
-    text="Welcome!",
     font=("Arial Black", 78, "bold"),
     bg="steelblue",
     fg="white"
